@@ -1,0 +1,531 @@
+//
+// Customize the child theme here with css overrides
+// or new selectors (for theme developers)
+// --------------------------------------------------
+a {
+    color:$primary;
+    &:hover, &:focus {
+        color: $link-hover-color;
+        text-decoration: none;
+    }
+}
+
+h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 {
+    color:$primary;
+    }
+.list-group .list-group-item.active::before {
+    background: $primary;
+}
+.list-group-item-action:hover, .list-group-item-action:focus {
+    color: #ffffff;
+}
+
+/////////btn/////////
+.btn-gray {
+    background-color: $btn-gray-bg;
+    border: 1px solid $btn-gray-border;
+}
+
+.btn-gray:not(:disabled):not(.disabled):active, .btn-gray:not(:disabled):not(.disabled).active, .show > .btn-gray.dropdown-toggle {
+    color: $btn-gray-active-color;
+}
+
+.btn-secondary {
+    background-color: $btn-secondary-bg;
+    border: 1px solid $btn-secondary-border;
+}
+.btn-primary {
+    color: #fff;
+    background-color: transparent;
+    border-color: $primary;
+    box-shadow: inset 0 0 0 rgba(255,255,255,0.15),0 0 0 rgba(0,0,0,0.075);
+}
+
+.btn-primary:hover, .btn-primary.hover, 
+.btn.btn-to-primary:not([disabled]):not(.disabled):hover, 
+.btn.btn-to-primary.hover:not([disabled]):not(.disabled) {
+    background-color: transparent;
+    border-color: $info;
+}
+
+.alert-warning::after {
+    color: $gray-100;
+}
+
+.alert-warning::before {
+    background-color: $primary;
+}
+
+.alert-warning {
+    color: $primary;
+    background-color: $info;
+    border-color: $info;
+}
+
+.nav-tabs-line .nav-link.active::before, .nav-tabs-line .nav-link.active:focus::before, .nav-tabs-line .nav-item.open .nav-link::before, .nav-tabs-line .nav-item.open .nav-link:focus::before {
+    background: $primary;
+}
+
+.offcanvas-cart-footer-row {
+    background-color:transparent;
+       border:1px solid $primary;
+}
+
+.btn {
+    border-radius: 0;
+}
+
+.btn-warning {
+    background-color: transparent;
+    border-color: $primary;
+}
+
+.btn-warning:hover, .btn-warning.hover {
+    background-color: darken($primary,5%);
+    border-color: darken($primary,5%);
+}
+
+.offcanvas-cart-footer-col {
+    .btn-success:hover, .btn-success.hover {
+        background-color: $primary;
+    }
+}
+
+.badge-warning,
+.card-body.address-list-item .btn-warning,
+.enter-address-body .btn-warning,
+.checkout-buttons .btn-danger,
+.checkout-data .btn-warning,
+.checkout-data .btn-danger {
+    background-color: $primary;
+    border-color: $primary;
+}
+
+.card-body.address-list-item .btn-warning:hover,
+.card-body.address-list-item .btn-warning:focus,
+.enter-address-body .btn-warning:hover,
+.enter-address-body .btn-warning:focus,
+.checkout-buttons .btn-danger:hover,
+.checkout-buttons .btn-danger:focus,
+.checkout-data .btn-warning:hover,
+.checkout-data .btn-warning:focus,
+.checkout-data .btn-danger:hover,
+.checkout-data .btn-danger:focus {
+    background-color: darken($primary,5%);
+    border-color: darken($primary,5%);
+}
+
+.btn-danger:not(:disabled):not(.disabled):active:focus,
+.btn.btn-to-danger:not(:disabled):not(.disabled):active:focus,
+.btn.btn-to-danger.focus:not(:disabled):not(.disabled):active,
+.btn.btn-to-danger.active:not(:disabled):not(.disabled):focus:not([disabled]),
+.show > .btn.btn-to-danger.dropdown-toggle:not(:disabled):not(.disabled):focus,
+.btn-danger:not(:disabled):not(.disabled).active:focus,
+.btn.btn-to-danger:not(:disabled):not(.disabled).active:focus,
+.btn.btn-to-danger.focus:not(:disabled):not(.disabled).active,
+.show > .btn-danger.dropdown-toggle:focus, .show > .dropdown-toggle.btn.btn-to-danger:focus,
+.show > .dropdown-toggle.btn.btn-to-danger.focus,
+:not(.show) > .btn-warning:not(:active):not(.active):focus,
+:not(.show) > .btn-warning:not(:active):not(.active).focus,
+:not(.show) > .btn-outline-warning:not(:active):not(.active):focus,
+:not(.show) > .btn-outline-warning:not(:active):not(.active).focus,
+:not(.show) > .btn-danger:not(:active):not(.active):focus,
+:not(.show) > .btn.btn-to-danger:not(:active):not(.active):focus,
+:not(.show) > .btn.btn-to-danger.focus:not(:active):not(.active),
+:not(.show) > .btn-danger:not(:active):not(.active).focus,
+:not(.show) > .btn-outline-danger:not(:active):not(.active):focus,
+:not(.show) > .btn-outline-danger:not(:active):not(.active).focus {
+    box-shadow: inset 0 3px 5px rgba(0,0,0,0.125),0 0 0 0 $gray-200;
+}
+
+.checkout-buttons {
+    .btn-danger:not(:disabled):not(.disabled):active,
+    .btn.btn-to-danger:not(:disabled):not(.disabled):not([disabled]):active,
+    .btn.btn-to-danger.active:not(:disabled):not(.disabled):not([disabled]),
+    .show > .btn.btn-to-danger.dropdown-toggle:not(:disabled):not(.disabled),
+    .btn-danger:not(:disabled):not(.disabled).active,
+    .show > .btn-danger.dropdown-toggle {
+        background-color: darken($primary,5%);
+        border-color: darken($primary,5%);
+    }
+}
+
+.checkout-data {
+    .btn-warning:not(:disabled):not(.disabled):active,
+    .btn-warning:not(:disabled):not(.disabled).active,
+    .show > .btn-warning.dropdown-toggle,
+    .btn-danger:not(:disabled):not(.disabled):active,
+    .btn.btn-to-danger:not(:disabled):not(.disabled):not([disabled]):active,
+    .btn.btn-to-danger.active:not(:disabled):not(.disabled):not([disabled]),
+    .show > .btn.btn-to-danger.dropdown-toggle:not(:disabled):not(.disabled),
+    .btn-danger:not(:disabled):not(.disabled).active,
+    .show > .btn-danger.dropdown-toggle {
+        background-color: darken($primary,5%);
+        border-color: darken($primary,5%);
+    }
+}
+.card-header {
+    background-color: transparent;
+}
+/////////////
+
+.facet-label {
+    &:hover, &:focus {
+        color: $facet-label-hover-color;
+    }
+}
+
+.facet-control-ui {
+    border: 1px solid $facet-control-ui-border-color;
+}
+
+.facet-item input:checked + .facet-control-ui, .facet-item:hover .facet-control-ui {
+    border-color: $facet-control-ui-border-color;
+}
+
+#content-wrapper {
+    border-bottom: 1px solid $content-wrapper-border-color;
+    padding-bottom: 2rem;
+}
+
+.artlist-no-separators .artlist-grid:not(.artlist-boxed) .art {
+    border-bottom-width: 1px !important;
+}
+
+.offcanvas {
+    background-color: $offcanvas-bg;
+}
+
+#offcanvas-menu {
+    .layer {
+        background: $offcanvas-bg;
+    }
+}
+
+#offcanvas-cart .throbber {
+    background-color: $offcanvas-bg;
+}
+
+.dropdown-menu {
+    margin: 0 0 0;
+    border: 1px solid $dropdown-menu-border;
+    border-radius: 0;
+}
+
+.badge-secondary {
+    background-color: $badge-secondary-bg;
+}
+.badge-primary {
+    color: white;
+    background-color: black;
+    border-color:$primary;
+}
+.badge:not(.badge-pill) {
+    border-radius: 0;
+}
+
+.cart-row-child {
+    background: $cart-row-child-bg;
+}
+
+.cart-summary .cart-summary-neg {
+    color: $cart-summary-neg-color;
+}
+
+.gal-nav .gal-item-viewport {
+    border: 1px solid $gal-item-viewport-border-color;
+}
+
+.gal-nav .gal-item-viewport:hover {
+    border-color: $gal-item-viewport-active-border-color;
+}
+
+.gal-nav .gal-current .gal-item-viewport {
+    border-color: $gal-item-viewport-active-border-color;
+    outline: 1px solid $gal-item-viewport-active-border-color !important;
+}
+
+#scroll-top {
+    border: 1px solid $scroll-top-border-color;
+    background: $scroll-top-bg;
+}
+
+//////////container//////
+@media (min-width: 1200px) {
+    .container {
+        max-width: 1240px;
+    }
+}
+
+@media (max-width: 992px) and (min-width:540px) {
+    .container {
+        max-width: 850px;
+    }
+}
+////////////////////
+#footer {
+    background-image: url("/Media/Default/Uploaded/footer.jpg");
+    background-color: #000;
+    background-repeat: no-repeat;
+    background-size: cover;
+    max-width: 100%;
+    height: auto;
+    padding-left: 12rem;
+    padding-right: 12rem;
+}
+
+@media (max-width: 992px) {
+    #footer {
+        padding-left: 5rem;
+        padding-right: 5rem;
+    }
+}
+
+@media (max-width: 768px) {
+    #footer {
+        padding-left: 3rem;
+        padding-right: 3rem;
+    }
+}
+@media (max-width: 576px) {
+    #footer {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+}
+////////////boxroyal/////////////
+.box-carousel-royal {
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    .heading{
+        text-align:center;
+    }
+    .product {
+        background-color: #000;
+        box-shadow: 0 0 5px 0 rgba(#fff, .15);
+        -moz-box-shadow: 0 0 5px 0 rgba(#fff, .15);
+        -webkit-box-shadow: 0 0 5px 0 rgba(#fff, .15);
+        z-index: 10;
+        border: 1px solid $border-main;
+        .artlist-grid {
+    padding: 0;
+}
+    }
+
+    .artlist-grid .art-box {
+        min-height: 280px;
+    }
+}
+
+@media (min-width: 768px) {
+    .box-carousel-royal {
+        &.carousel-royal-right {
+            .product {
+                transform: translate(0, 0);
+                position: relative;
+            }
+        }
+
+        &.carousel-royal-left {
+            .product {
+                transform: translate(0, 0);
+                position: relative;
+                float: left;
+            }
+        }
+    }
+}
+
+[dir=rtl] {
+    @media (min-width: 768px) {
+        .box-carousel-royal {
+            &.carousel-royal-right {
+                .product {
+                    transform: translate(0, 0);
+                    position: relative;
+                }
+            }
+
+            &.carousel-royal-left {
+                .product {
+                    transform: translate(0, 0);
+                    position: relative;
+                    float: left;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .box-carousel-royal {
+        margin-bottom: 4rem;
+    }
+}
+/////////////////////////////
+.heading-center {
+    h3 {
+        margin-bottom: 1.5rem;
+    }
+}
+
+///////canvas////
+.offcanvas {
+    &.offcanvas-shadow {
+        box-shadow: 0 0 24px rgba($gray-900, 0.3);
+    }
+}
+////////
+/////fixpic//////
+.fixpic {
+    clear:both;
+    .ttaboutus {
+        position:relative;
+        img {
+            background-size: cover;
+            background-position: center center;
+            height: auto;
+            width: 100%;
+        }
+    }
+
+    .ttabout-content {
+        padding: 4.5rem;
+        position: absolute;
+        z-index: 100;
+        top: 5%;
+    }
+
+    .ttabout-heading {
+        font-size: 2.3rem;
+        font-family: lithos pro;
+        text-shadow: 0 0 2px black;
+    }
+
+    .ttabout-subheading {
+        font-size: 1.8rem;
+        color: $red;
+        text-shadow: 0 0 2px black;
+    }
+
+    .ttabout-desc {
+        font-size: 1.1rem;
+        color: $gray-400;
+        text-shadow: 0 0 2px black;
+    }
+    @media (max-width: 992px) {
+        .ttabout-content {
+        padding: 2.5rem;
+        top: 5%;
+    }
+        }
+    @media (max-width: 776px) {
+        .ttabout-content {
+        padding: 0.8rem;
+        top: 1%;
+    }
+        .ttabout-heading {
+        font-size: 1.8rem;
+    }
+
+    .ttabout-subheading {
+        font-size: 1.4rem;
+    }
+
+    .ttabout-desc {
+        font-size: 1rem;
+    }
+        }
+@media (max-width: 500px) {
+
+    .ttabout-subheading {
+        display:none;
+    }
+
+    .ttabout-desc {
+        display:none;
+    }
+        }
+}
+//////////
+////news
+.news-list-homepage{
+    .news-title{
+    a{
+        border-bottom:1px solid $primary;
+        padding-bottom:0.3rem;
+        &:hover, &:focus{
+            text-decoration:none;
+            color:$primary;
+        }
+    }
+}
+}
+////////
+.card{
+    border-radius:0;
+}
+.card-img {
+    border-radius: 0;
+}
+//////Image-box-plugin//////
+.Image-box-plugin {
+    .card {
+            padding-top: 1rem;
+    padding-down: 1rem;
+    -ms-flex-direction:row;
+    a{
+        cursor:pointer;
+    }
+        &:before {
+            background: rgba(255,255,255,0.7) none repeat scroll 0 0;
+            bottom: 20px;
+            content: "";
+            left: 20px;
+            position: absolute;
+            right: 20px;
+            top: 20px;
+            transform: scale(0);
+            -webkit-transform: scale(0);
+            -ms-transform: scale(0);
+            -o-transform: scale(0);
+            opacity: 1;
+            -khtml-opacity: 1;
+            -moz-opacity: 1;
+        }
+        &:hover::before {
+    transform: scale(1);
+    -webkit-transform: scale(1);
+    -ms-transform: scale(1);
+    -o-transform: scale(1);
+    transition-duration: 1s;
+    -moz-transition-duration: 1s;
+    -webkit-transition-duration: 1s;
+    -khtml-transition-duration: 1s;
+    -o-transition-duration: 1s;
+    opacity: 0;
+    -khtml-opacity: 0;
+    -moz-opacity: 0;
+}
+        
+    }
+}
+
+@media (max-width: 576px) {
+    .Image-box-plugin {
+        &.card-deck{
+            .card {
+            -ms-flex-direction:row;
+        }
+            }
+        .card {
+            .card-img-overlay{
+                display:none !important;
+            }
+        }
+    }
+}
+//////
+.Image-card-box-plugin{
+    padding:1rem 0;
+}

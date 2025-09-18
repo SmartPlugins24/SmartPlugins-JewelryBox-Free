@@ -1,0 +1,31 @@
+// Variable overrides
+//
+// Copy variables from `_variables.scss` to this file to override default values
+// without modifying source files.
+
+$input-bg:                              $site-bg !default;
+$input-border-color:                    $border-main !default;
+$border-group:                          $border-main;
+$btn-gray-bg:                           $site-bg;
+$btn-gray-border:                       $border-main;
+$btn-gray-active-color:                 $site-bg;
+$btn-secondary-bg:                      $site-bg;
+$btn-secondary-border:                  $border-main;
+$facet-label-hover-color:               $gray-400;
+$facet-control-ui-border-color:         $border-main;
+$artlist-grid-border-color:             $border-main;
+$content-wrapper-border-color:          $border-main;
+$offcanvas-bg:                          $site-bg;
+$link-hover-color:                      $info;
+$dropdown-menu-border:                  $border-main;
+$mf-dropdown-border-color:              $border-main;
+$badge-secondary-bg:                    $primary;
+$cart-row-child-bg:                     $site-bg;
+$cart-summary-neg-color:                $red;
+$gal-item-viewport-active-border-color: #fff;
+$gal-item-viewport-border-color:        $border-main;
+$scroll-top-border-color:               $border-main;
+$scroll-top-bg:                         $site-bg;
+$pd-tierprices-bg:                      $site-bg;
+$footer-bottom-wrapper-border-color:    $border-main;
+
